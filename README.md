@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hello there! :relaxed:
 
+Willkommen auf meiner GitHub-Seite.
 <!--
 **Aifos1463/Aifos1463** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
